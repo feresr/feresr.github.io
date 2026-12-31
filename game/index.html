@@ -40,11 +40,27 @@
 				<h2><strong>GAME </strong>DEVBLOG<br /></h2>
 			</header>
 			<p><em>2022 - Today</em></p>
-			<p>Notes on a 2D/3D game engine I've been building from scratch in Rust since 2022. I'm building it by hand, without a game engine or AI assistance. Its only dependency so far is SDL3's GPU API, used as a thin GPU abstraction.</p>
+			<p>Notes on a 2D/3D game engine I've been building from scratch in Rust since 2022. I'm building it by hand, without a game engine or AI assistance.</p>
 			<p>It's heavily inspired by <a href="https://animalwell.net/">Animal Well</a> and <a href="https://handmadehero.org/">Handmade Hero</a>.</p>
 			<div class="youtube-embed">
 				<iframe src="https://www.youtube-nocookie.com/embed/ZbGCRy8ItlM" title="Game development video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 			</div>
+		</section>
+
+		<section id="capabilities">
+			<header class="major">
+				<h2>Engine capabilities</h2>
+			</header>
+			<ul>
+				<li>Low-level graphics abstraction with a swappable backend, currently implemented using SDL3 GPU (the engine itself does not depend on SDL3)</li>
+				<li>Sprite batching</li>
+				<li>Bitmap font rendering</li>
+				<li>Asset packing for sprite atlases, models, and audio</li>
+				<li>Hot reloading for game code, sprites, and shaders</li>
+				<li>Cache-friendly, packed entity storage with an ECS-like design and no dynamic dispatch</li>
+				<li>No runtime allocations</li>
+				<li>Aseprite animation support through a custom export workflow</li>
+			</ul>
 		</section>
 
 		<section id="posts">
