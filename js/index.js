@@ -151,7 +151,6 @@ var loadBackground = function () {
     };
   };
 
-  document.querySelector("#header").style.cursor = "none";
   document.querySelector("#header").addEventListener("mousemove", (evt) => {
     const mPos = getMousePos(evt);
 

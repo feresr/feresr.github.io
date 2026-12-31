@@ -1,0 +1,141 @@
+<!DOCTYPE HTML>
+<html>
+
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<head>
+	<title>Game devblog — Fernando Raviola</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<link rel="stylesheet" href="/assets/css/main.css" />
+
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-1270M9V6P3"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { dataLayer.push(arguments); }
+		gtag('js', new Date());
+		gtag('config', 'G-1270M9V6P3');
+	</script>
+</head>
+
+<body class="is-preload" onload="loadBackground();">
+
+	<canvas id="surface" style="position:fixed; z-index: -1">
+		Your browser does not support HTML5
+	</canvas>
+	<script src="/js/index.js"></script>
+
+	<header id="header">
+		<div class="inner">
+			<a href="/" class="image avatar"><img src="/images/avatar.png" alt="" /></a>
+			<h1><strong>Fernando Raviola</strong><br /></h1>
+			<h4><a href="/">← Home</a></h4>
+		</div>
+	</header>
+
+	<div id="main">
+
+		<section id="one">
+			<header class="major">
+				<h2><strong>GAME </strong>DEVBLOG<br /></h2>
+			</header>
+			<p><em>2022 - Today</em></p>
+			<p>Notes on a 2D/3D game engine I've been building from scratch in Rust since 2022. I'm building it by hand, without a game engine or AI assistance. Its only dependency so far is SDL3's GPU API, used as a thin GPU abstraction.</p>
+			<p>It's heavily inspired by <a href="https://animalwell.net/">Animal Well</a> and <a href="https://handmadehero.org/">Handmade Hero</a>.</p>
+			<div class="youtube-embed">
+				<iframe src="https://www.youtube-nocookie.com/embed/ZbGCRy8ItlM" title="Game development video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+			</div>
+		</section>
+
+		<section id="posts">
+			<article class="work-item">
+				<h2>Starting the devlog</h2>
+				<p>WIP - I will write about my process here someday. But for now here are some game progress images in no particular order.</p>
+				<div class="row">
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-engine-cover.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-engine-cover.jpg" alt="Dark pixel-art game scene with a player character and debug interface." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/render-config-scene.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/render-config-scene.jpg" alt="Pixel-art game scene with a red room and render configuration controls." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/offscreen-render-targets.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/offscreen-render-targets.jpg" alt="Game scene with offscreen render target previews and render configuration controls." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/bloom-postprocessing.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/bloom-postprocessing.jpg" alt="Pixel-art game scene with bloom and postprocessing controls beside offscreen render previews." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/character-render-test.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/character-render-test.jpg" alt="Pixel-art scene with a brightly colored character model and game debug panel." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/map-editor.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/map-editor.jpg" alt="Map editor showing a level layout, asset palette, and layer controls." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/map-editor-tiles.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/map-editor-tiles.jpg" alt="Map editor displaying a tiled level and tile palette controls." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/rainbow-debug-scene.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/rainbow-debug-scene.jpg" alt="Pixel-art game scene with a debug overlay and bright purple and blue render previews." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/pixel-platformer.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/pixel-platformer.jpg" alt="Pixel-art platformer scene with blue brick platforms and a player character." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/debug-cube.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/debug-cube.jpg" alt="A 3D question-mark block in the game engine's debug view." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<a class="image fit" href="/images/game-devblog/editor-lighting.jpg" target="_blank" rel="noopener noreferrer">
+							<img src="/images/game-devblog/editor-lighting.jpg" alt="Game viewport with lighting controls and a pixel-art scene." />
+						</a>
+					</div>
+					<div class="col-6 col-12-xsmall">
+						<video controls preload="metadata" poster="/images/game-devblog/aaa-error-poster.jpg" style="display: block; width: 100%; height: auto;">
+							<source src="/videos/game-devblog/aaa-error.mp4" type="video/mp4" />
+							Your browser does not support embedded video.
+						</video>
+					</div>
+				</div>
+			</article>
+		</section>
+
+	</div>
+
+	<footer id="footer">
+		<div class="inner">
+			<ul class="icons">
+				<li><a href="https://twitter.com/fernandoraviola" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+				<li><a href="https://github.com/feresr" class="icon brands fa-github"><span class="label">Github</span></a></li>
+				<li><a href="mailto:fernandoraviola@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
+			</ul>
+		</div>
+	</footer>
+
+	<script src="/assets/js/jquery.min.js"></script>
+	<script src="/assets/js/jquery.poptrox.min.js"></script>
+	<script src="/assets/js/browser.min.js"></script>
+	<script src="/assets/js/breakpoints.min.js"></script>
+	<script src="/assets/js/util.js"></script>
+	<script src="/assets/js/main.js"></script>
+
+</body>
+
+</html>
