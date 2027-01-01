@@ -3430,6 +3430,10 @@ input, select, textarea {
 		}
 	}
 
+	#posts .game-gallery {
+		margin-top: 4em;
+	}
+
 	.theme-toggle {
 		position: fixed;
 		top: 1.25rem;
