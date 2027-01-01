@@ -3278,3 +3278,156 @@ input, select, textarea {
 			}
 
 	}
+
+/* Dark mode */
+
+	@media (prefers-color-scheme: dark) {
+		html {
+			color-scheme: dark;
+		}
+
+		body {
+			background: #161a22;
+		}
+
+		body, input, select, textarea {
+			color: #d8dee9;
+		}
+
+		h1, h2, h3, h4, h5, h6, strong, b {
+			color: #eceff4;
+		}
+
+		a {
+			color: #88c0d0;
+		}
+
+		a:hover {
+			color: #8fbcbb !important;
+		}
+
+		header p, label, table th {
+			color: #b4becb;
+		}
+
+		hr, #main > section, ul.alt li, table tbody tr,
+		table thead, table tfoot, table.alt tbody tr td {
+			border-color: #343b49;
+		}
+
+		blockquote {
+			border-left-color: #4c566a;
+		}
+
+		code {
+			background: #202630;
+			border-color: #343b49;
+		}
+
+		input[type="text"],
+		input[type="password"],
+		input[type="email"],
+		select,
+		textarea,
+		input[type="checkbox"] + label:before,
+		input[type="radio"] + label:before {
+			background-color: #202630;
+			border-color: #3b4554;
+			color: #e5e9f0;
+		}
+
+		select option {
+			background: #202630;
+			color: #e5e9f0;
+		}
+
+		input[type="text"]:focus,
+		input[type="password"]:focus,
+		input[type="email"]:focus,
+		select:focus,
+		textarea:focus,
+		input[type="checkbox"]:focus + label:before,
+		input[type="radio"]:focus + label:before {
+			border-color: #88c0d0;
+		}
+
+		input[type="checkbox"]:checked + label:before,
+		input[type="radio"]:checked + label:before {
+			background: #5e81ac;
+			border-color: #5e81ac;
+			color: #fff;
+		}
+
+		table tbody tr:nth-child(2n + 1) {
+			background-color: #1c222b;
+		}
+
+		input[type="submit"],
+		input[type="reset"],
+		input[type="button"],
+		.button {
+			border-color: #4c566a;
+			color: #d8dee9 !important;
+		}
+
+		input[type="submit"]:hover,
+		input[type="reset"]:hover,
+		input[type="button"]:hover,
+		.button:hover {
+			border-color: #88c0d0;
+			color: #88c0d0 !important;
+		}
+
+		input[type="submit"].primary,
+		input[type="reset"].primary,
+		input[type="button"].primary,
+		.button.primary {
+			background-color: #88c0d0;
+			border-color: #88c0d0;
+			color: #161a22 !important;
+		}
+
+		input[type="submit"].primary:hover,
+		input[type="reset"].primary:hover,
+		input[type="button"].primary:hover,
+		.button.primary:hover {
+			background-color: #8fbcbb;
+			border-color: #8fbcbb;
+			color: #161a22 !important;
+		}
+
+		input[type="submit"].disabled, input[type="submit"]:disabled,
+		input[type="reset"].disabled, input[type="reset"]:disabled,
+		input[type="button"].disabled, input[type="button"]:disabled,
+		.button.disabled, .button:disabled {
+			background-color: #2d333d !important;
+			border-color: #2d333d !important;
+			color: #929cab !important;
+		}
+
+		#header,
+		#header strong, #header b,
+		#header h2, #header h3, #header h4, #header h5, #header h6 {
+			color: #eceff4;
+		}
+
+		#header h1,
+		#footer .icons a,
+		#footer .copyright {
+			color: #b4becb;
+		}
+
+		#footer .copyright li {
+			border-left-color: rgba(216, 222, 233, 0.25);
+		}
+
+		.poptrox-popup,
+		.poptrox-popup .caption {
+			background: #1c222b;
+			color: #e5e9f0;
+		}
+
+		.poptrox-popup {
+			box-shadow: 0 0.1em 0.3em 0 rgba(0, 0, 0, 0.5);
+		}
+	}
