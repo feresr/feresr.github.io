@@ -7,6 +7,7 @@
 	<title>Game devblog — Fernando Raviola</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<script src="/js/theme.js"></script>
 	<link rel="stylesheet" href="/assets/css/main.css" />
 
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-1270M9V6P3"></script>
@@ -19,6 +20,10 @@
 </head>
 
 <body class="is-preload" onload="loadBackground();">
+
+	<button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode" hidden>
+		<i class="fas fa-moon" aria-hidden="true"></i>
+	</button>
 
 	<canvas id="surface" style="position:fixed; z-index: -1">
 		Your browser does not support HTML5
