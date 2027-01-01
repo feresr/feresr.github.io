@@ -32,6 +32,7 @@
 	const applyTheme = (theme) => {
 		root.dataset.theme = theme;
 		syncToggle(theme);
+		window.dispatchEvent(new CustomEvent('themechange', { detail: { theme } }));
 	};
 
 	applyTheme(hasSavedTheme ? savedTheme : (systemTheme.matches ? 'dark' : 'light'));

@@ -12,6 +12,7 @@ precision mediump float;
 uniform vec2 iResolution;
 uniform float iTime;
 uniform vec2 iMouse;
+uniform vec3 iColor;
 
 const float THRESHOLD = 0.9;
 const int CIRCLE_COUNT = 6;
@@ -57,11 +58,7 @@ void main()
    
     if (f >= .05) {
         //vec3 col = 0.5 + 0.5*cos(iTime+uv.xyx+vec3(0,2,4)) * 0.6;
-        gl_FragColor = vec4(.9264, .9382, .9578, 1.0);    //white
-        //gl_FragColor = vec4(229.0/255.0, 233.0/255.0, 240.0/255.0, 1.0);    //dark white
-        //gl_FragColor = vec4(0.1803, 0.2039, 0.2509, 1.0); //black
-        //gl_FragColor = vec4(76.0/255.0, 86.0/255.0, 106.0/255.0, 1.0); //black light
-        //gl_FragColor = vec4(94.0/255.0, 129.0/255.0,171.0/255.0, 1.0); //cyan
+        gl_FragColor = vec4(iColor, 1.0);
         
     } else {
         gl_FragColor = vec4(0,0,0,0);   
@@ -76,6 +73,7 @@ precision mediump float;
 uniform vec2 iResolution;
 uniform float iTime;
 uniform vec2 iMouse;
+uniform vec3 iColor;
 
 const float THRESHOLD = 0.9;
 const int CIRCLE_COUNT = 6;
@@ -121,11 +119,7 @@ void main()
    
     if (f >= .05) {
         //vec3 col = 0.5 + 0.5*cos(iTime+uv.xyx+vec3(0,2,4)) * 0.6;
-        gl_FragColor = vec4(.9264, .9382, .9578, 1.0);    //white
-        //gl_FragColor = vec4(229.0/255.0, 233.0/255.0, 240.0/255.0, 1.0);    //dark white
-        //gl_FragColor = vec4(0.1803, 0.2039, 0.2509, 1.0); //black
-        //gl_FragColor = vec4(76.0/255.0, 86.0/255.0, 106.0/255.0, 1.0); //black light
-        //gl_FragColor = vec4(94.0/255.0, 129.0/255.0,171.0/255.0, 1.0); //cyan
+        gl_FragColor = vec4(iColor, 1.0);
         
     } else {
         gl_FragColor = vec4(0,0,0,0);   
@@ -290,6 +284,18 @@ var loadBackground = function () {
   var timeLocation = gl.getUniformLocation(program, "iTime");
   var mouseLocation = gl.getUniformLocation(program, "iMouse");
   var resolutionLocation = gl.getUniformLocation(program, "iResolution");
+  var colorLocation = gl.getUniformLocation(program, "iColor");
+  var setShaderTheme = function (theme) {
+    var color = theme === "dark"
+      ? [0.1803, 0.2039, 0.2509]
+      : [0.9264, 0.9382, 0.9578];
+    gl.uniform3f(colorLocation, color[0], color[1], color[2]);
+  };
+  setShaderTheme(document.documentElement.dataset.theme);
+  window.addEventListener("themechange", (event) => {
+    setShaderTheme(event.detail.theme);
+  });
+
   function draw(now) {
     if (window.innerWidth / window.innerHeight < 1.25) {
       canvas.width = 0;
